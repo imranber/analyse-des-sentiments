@@ -1,0 +1,6 @@
+# Data files
+airline_sentiment_dataset.csv
+lstm_model_multiclass.h5
+tokenizer_multiclass.pkl
+training.1600000.processed.noemoticon.csv
+Tweets.csv
